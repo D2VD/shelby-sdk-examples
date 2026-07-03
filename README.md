@@ -2,6 +2,7 @@
 
 A collection of practical Node.js examples demonstrating how to use the official Shelby SDK.
 
+
 ## Features
 
 - Upload blobs
@@ -10,8 +11,18 @@ A collection of practical Node.js examples demonstrating how to use the official
 - Fund an account with ShelbyUSD
 - Fund an account with APT
 - Environment variable configuration
+<<<<<<< HEAD
 - Secure .env.example setup
 
+=======
+
+- Secure .env.example setup
+- Shelby Testnet
+- Aptos TypeScript SDK
+
+## Examples
+
+>>>>>>> 3fd38fc (Add funding examples and update README)
 - ✅ Upload Blob
 - ✅ Download Blob
 - ✅ Batch Upload
@@ -34,26 +45,36 @@ SHELBY_API_KEY=your_api_key_here
 
 ## Run Examples
 
-Upload a blob:
+### Upload
 
 ```bash
 node examples/upload.mjs
 ```
 
-Download a blob:
+### Download
 
 ```bash
 node examples/download.mjs
 ```
 
-Batch upload blobs:
+### Batch Upload
 
 ```bash
 node examples/batch-upload.mjs
 ```
-node examples/fund-shelbyusd.mjs
 
+
+### Fund ShelbyUSD
+
+```bash
+node examples/fund-shelbyusd.mjs
+```
+
+### Fund APT
+
+```bash
 node examples/fund-apt.mjs
+```
 
 ## Requirements
 
