@@ -7,14 +7,16 @@ A collection of practical Node.js examples demonstrating how to use the official
 - Upload blobs
 - Download blobs
 - Batch upload multiple blobs
+- Fund an account with ShelbyUSD
+- Fund an account with APT
 - Environment variable configuration
-- Secure `.env.example` setup
+- Secure .env.example setup
 
-## Examples
-
-- ✅ **Upload Blob** – Upload a single blob to Shelby Network.
-- ✅ **Download Blob** – Download a previously uploaded blob.
-- ✅ **Batch Upload** – Upload multiple blobs in a single operation.
+- ✅ Upload Blob
+- ✅ Download Blob
+- ✅ Batch Upload
+- ✅ Fund ShelbyUSD
+- ✅ Fund APT
 
 ## Installation
 
@@ -49,6 +51,9 @@ Batch upload blobs:
 ```bash
 node examples/batch-upload.mjs
 ```
+node examples/fund-shelbyusd.mjs
+
+node examples/fund-apt.mjs
 
 ## Requirements
 
