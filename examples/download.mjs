@@ -1,8 +1,12 @@
 import "dotenv/config";
 import { ShelbyClient } from "@shelby-protocol/sdk/node";
+import { Network } from "@aptos-labs/ts-sdk";
+import { checkEnv } from "./checkEnv.mjs";
+
+checkEnv(["SHELBY_API_KEY"]);
 
 const client = new ShelbyClient({
-  network: "shelbynet",
+  network: Network.SHELBYNET,
   apiKey: process.env.SHELBY_API_KEY,
 });
 
@@ -12,9 +16,9 @@ try {
     blobName: "sdk-test.txt",
   });
 
-  console.log("✅ Download başarılı!");
+  console.log("✅ Download successful!");
   console.log(new TextDecoder().decode(blob.data));
 } catch (err) {
-  console.error("❌ Download başarısız:");
+  console.error("❌ Download failed:");
   console.error(err);
 }
